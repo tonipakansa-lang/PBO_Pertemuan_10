@@ -1,0 +1,14 @@
+
+{
+    "name": "pti/edumanage-pbo",
+    "description": "PBO Pertemuan 10 - UML Class Diagram dan Relasi Antarkelas",
+    "type": "project",
+    "require": {
+        "php": ">=8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
